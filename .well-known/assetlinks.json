@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.terangasubs.app",
+      "sha256_cert_fingerprints": [
+        "D9:3A:8D:AA:E1:73:8F:26:37:D8:6D:D3:99:9D:A5:01:EB:67:82:E5:22:28:80:B0:70:A3:23:54:50:CC:3C:70"
+      ]
+    }
+  }
+]
